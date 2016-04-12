@@ -1,5 +1,5 @@
-===== Manual =====
+# Manual
 
-  # First Test
-  # Second Test
-  # Last Test
+* First Test
+* Second Test
+* Last Test
